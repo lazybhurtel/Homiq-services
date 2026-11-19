@@ -1,0 +1,71 @@
+{
+  "business": {
+    "name": "Homiq",
+    "tagline": "Professional Plumbing & Electrical Services",
+    "address": {
+      "building": "Mega Complex",
+      "street": "Main Road",
+      "locality": "Birtamode",
+      "district": "Jhapa",
+      "province": "Koshi Province",
+      "country": "Nepal",
+      "postalCode": "57204",
+      "fullAddress": "Mega Complex, Birtamode, Jhapa, Nepal"
+    },
+    "coordinates": {
+      "lat": 26.6394,
+      "lng": 87.9937
+    },
+    "contact": {
+      "phone": "+977-9800000000",
+      "email": "hello@homiq.com.np",
+      "whatsapp": "+977-9800000000"
+    },
+    "hours": {
+      "monday": "08:00 - 18:00",
+      "tuesday": "08:00 - 18:00",
+      "wednesday": "08:00 - 18:00",
+      "thursday": "08:00 - 18:00",
+      "friday": "08:00 - 18:00",
+      "saturday": "09:00 - 16:00",
+      "sunday": "Closed"
+    }
+  },
+  "map": {
+    "provider": "google",
+    "center": {
+      "lat": 26.6394,
+      "lng": 87.9937
+    },
+    "zoom": 16,
+    "markerTitle": "Homiq - Mega Complex, Birtamode",
+    "mapType": "roadmap",
+    "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3571.XXXX!2d87.9937!3d26.6394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDM4JzIxLjgiTiA4N8KwNTknMzcuMyJF!5e0!3m2!1sen!2snp!4vXXXX",
+    "directionsUrl": "https://www.google.com/maps/dir//Mega+Complex+Birtamode"
+  },
+  "serviceArea": {
+    "primary": "Birtamode",
+    "nearby": [
+      "Damak",
+      "Bhadrapur",
+      "Mechinagar",
+      "Arjundhara",
+      "Shivasatakshi",
+      "Kankai"
+    ],
+    "radiusKm": 15
+  },
+  "seo": {
+    "primaryKeywords": [
+      "plumber in Birtamode",
+      "electrician in Birtamode",
+      "home services Birtamode"
+    ],
+    "secondaryKeywords": [
+      "plumbing services Birtamode",
+      "electrical repairs Birtamode",
+      "plumber Jhapa",
+      "electrician Jhapa"
+    ]
+  }
+}

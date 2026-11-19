@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homiq — Professional Plumbing & Electrical Services in Birtamode</title>
+  <meta name="description" content="Book trusted plumbers and electricians in Birtamode, Jhapa. Homiq offers reliable plumbing services and electrical repairs with easy online booking.">
+  <meta name="keywords" content="plumber in Birtamode, electrician in Birtamode, home services Birtamode, plumbing services Birtamode, electrical repairs Birtamode">
+  <meta name="author" content="Homiq">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Homiq — Plumbing & Electrical Services in Birtamode">
+  <meta property="og:description" content="Trusted home services in Birtamode, Jhapa. Book plumbers and electricians online.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://homiq.com.np/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- LocalBusiness Schema for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Homiq",
+    "description": "Professional plumbing and electrical services in Birtamode, Jhapa, Nepal.",
+    "url": "https://homiq.com.np",
+    "telephone": "+977-9800000000",
+    "email": "hello@homiq.com.np",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Birtamode",
+      "addressRegion": "Jhapa",
+      "addressCountry": "NP"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Birtamode"
+    },
+    "serviceType": ["Plumbing Services", "Electrical Services"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER & NAVIGATION
+       Sticky navbar with mobile hamburger menu
+       ============================================ -->
+  <header id="header">
+    <nav role="navigation" aria-label="Main navigation">
+      <a href="#" class="logo" aria-label="Homiq Home">
+        <img src="logo.png" alt="Homiq Logo" class="logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#join">Join Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#booking" class="btn btn-primary">Book Service</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+    <!-- Mobile dropdown menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" onclick="closeMobileMenu()">Home</a>
+      <a href="#services" onclick="closeMobileMenu()">Services</a>
+      <a href="#join" onclick="closeMobileMenu()">Join Us</a>
+      <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+      <a href="#booking" class="btn btn-primary" onclick="closeMobileMenu()">Book Service</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+         HERO SECTION
+         Main headline + CTA buttons + hero image
+         ============================================ -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <div class="hero-badge">🏠 Serving Birtamode Since 2024</div>
+        <h1 id="hero-heading">Professional Plumbing & <span>Electrical Services</span> in Birtamode</h1>
+        <p>Need a reliable plumber in Birtamode or an electrician for home repairs? Homiq connects you with skilled professionals for all your plumbing and electrical needs. Book online in minutes — we'll handle the rest.</p>
+        <div class="hero-buttons">
+          <a href="#booking" class="btn btn-primary">Book Service</a>
+          <a href="#join" class="btn btn-outline">Join as Professional</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80" 
+               alt="Friendly plumber shaking hands with a homeowner after completing a repair service" 
+               loading="eager" width="600" height="480">
+        </div>
+        <!-- Floating badges with soft animation -->
+        <div class="floating-badge badge-1">
+          <span class="badge-icon" style="background:#FEF3C7;">⚡</span>
+          Electrical
+        </div>
+        <div class="floating-badge badge-2">
+          <span class="badge-icon" style="background:#DBEAFE;">🚿</span>
+          Plumbing
+        </div>
+        <div class="floating-badge badge-3">
+          <span class="badge-icon" style="background:#F3E8FF;">📍</span>
+          Birtamode
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CUSTOMER BOOKING FORM
+         Compact card below hero for quick conversions
+         ============================================ -->
+    <section class="booking-section" id="booking" aria-labelledby="booking-heading">
+      <div class="booking-card fade-up">
+        <h3 id="booking-heading">Book Your Service</h3>
+        <!-- 
+          FORM STRATEGY:
+          Option A (Current): Uses Formspree via fetch in script.js
+          Option B (Google Forms): Replace this <form> with a Google Form embed iframe
+          See script.js comments for full setup instructions.
+        -->
+        <form class="booking-form" onsubmit="handleBooking(event)">
+          <input type="hidden" name="_subject" value="New Service Booking - Homiq">
+          <div class="form-group">
+            <label for="book-name">Full Name</label>
+            <input type="text" id="book-name" name="name" placeholder="Your full name" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="book-phone">Phone Number</label>
+            <input type="tel" id="book-phone" name="phone" placeholder="98XXXXXXXX" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="book-service">Service</label>
+            <select id="book-service" name="service" required aria-required="true">
+              <option value="" disabled selected>Select a service</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="electrical">Electrical</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="book-address">Address</label>
+            <input type="text" id="book-address" name="address" placeholder="Your address in Birtamode" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="book-date">Preferred Date</label>
+            <input type="date" id="book-date" name="date" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <button type="submit" class="btn btn-primary" style="width:100%;">Book Your Service</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SERVICES SECTION
+         8 service cards: 4 electrical + 4 plumbing
+         ============================================ -->
+    <section id="services" class="light-bg" aria-labelledby="services-heading">
+      <div class="section-header fade-up">
+        <h2 id="services-heading">Our Services</h2>
+        <p>From leaky pipes to faulty wiring, our skilled professionals handle it all across Birtamode and nearby areas in Jhapa.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Electrical Services -->
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80" 
+                 alt="Electrician repairing electrical panel with professional tools" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Electrical Repairs</h3>
+            <p>Quick diagnosis and repair of electrical faults, short circuits, and power issues in your home.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=600&q=80" 
+                 alt="Professional house wiring installation with organized electrical cables" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>House Wiring</h3>
+            <p>Complete wiring solutions for new homes, renovations, and electrical system upgrades.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" 
+                 alt="Electrician installing modern light switch on white wall" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Switch Installation</h3>
+            <p>Installation and replacement of switches, sockets, and electrical outlets with safety compliance.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=600&q=80" 
+                 alt="Modern ceiling lighting installation in a bright living room" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Lighting Installation</h3>
+            <p>Ceiling lights, LED fixtures, outdoor lighting, and decorative lighting setup for your home.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <!-- Plumbing Services -->
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600&q=80" 
+                 alt="Plumber fixing water pipe leak under bathroom sink" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Leak Repairs</h3>
+            <p>Fast and effective fixing of pipe leaks, tap drips, and water wastage issues in any room.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" 
+                 alt="Modern bathroom plumbing fixtures and sink installation" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Bathroom Plumbing</h3>
+            <p>Toilet repairs, shower installations, basin fitting, and complete bathroom plumbing solutions.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=600&q=80" 
+                 alt="Kitchen sink plumbing installation with modern fixtures" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Kitchen Plumbing</h3>
+            <p>Sink installation, pipe repairs, dishwasher connections, and kitchen water line services.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+        <article class="service-card fade-up">
+          <div class="service-img">
+            <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600&q=80" 
+                 alt="Professional drain cleaning service using specialized equipment" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Drain Cleaning</h3>
+            <p>Clear clogged drains, sewer lines, and pipes to restore smooth water flow in your home.</p>
+            <a href="#booking" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.9rem;">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================
+         HOW IT WORKS
+         4-step process explanation
+         ============================================ -->
+    <section aria-labelledby="how-heading">
+      <div class="section-header fade-up">
+        <h2 id="how-heading">How Homiq Works</h2>
+        <p>Getting your home repairs done has never been this simple. Four easy steps to a hassle-free service.</p>
+      </div>
+      <div class="steps-grid fade-up">
+        <div class="step">
+          <div class="step-icon">🔧</div>
+          <h3>Choose Service</h3>
+          <p>Select plumbing or electrical from our service list.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">📅</div>
+          <h3>Book Online</h3>
+          <p>Fill in your details and pick a convenient time.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">🚐</div>
+          <h3>Technician Visits</h3>
+          <p>A verified professional arrives at your doorstep.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">✅</div>
+          <h3>Problem Solved</h3>
+          <p>Your issue is fixed and your home is back to normal.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         WHY CHOOSE HOMIQ
+         6 feature cards
+         ============================================ -->
+    <section class="light-bg" aria-labelledby="why-heading">
+      <div class="section-header fade-up">
+        <h2 id="why-heading">Why Choose Homiq</h2>
+        <p>We are committed to delivering the best home services experience in Birtamode.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card fade-up">
+          <div class="feature-icon">🛡️</div>
+          <h3>Verified Professionals</h3>
+          <p>Every technician is background-checked and skilled before joining our platform.</p>
+        </article>
+        <article class="feature-card fade-up">
+          <div class="feature-icon">💰</div>
+          <h3>Transparent Pricing</h3>
+          <p>No hidden charges. Get upfront pricing before any work begins.</p>
+        </article>
+        <article class="feature-card fade-up">
+          <div class="feature-icon">⚡</div>
+          <h3>Quick Response</h3>
+          <p>Fast booking confirmation and prompt arrival at your location.</p>
+        </article>
+        <article class="feature-card fade-up">
+          <div class="feature-icon">🔧</div>
+          <h3>Reliable Work</h3>
+          <p>Quality repairs and installations that last, backed by our service guarantee.</p>
+        </article>
+        <article class="feature-card fade-up">
+          <div class="feature-icon">📱</div>
+          <h3>Easy Booking</h3>
+          <p>Book a plumber or electrician in Birtamode in just a few clicks.</p>
+        </article>
+        <article class="feature-card fade-up">
+          <div class="feature-icon">💬</div>
+          <h3>Friendly Support</h3>
+          <p>Our local team is always ready to help with your questions and concerns.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================
+         JOIN OUR TEAM
+         Recruitment section for plumbers & electricians
+         ============================================ -->
+    <section id="join" aria-labelledby="join-heading">
+      <div class="join-grid">
+        <div class="join-img fade-up">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80" 
+               alt="Professional technician smiling while holding tools, ready for work" loading="lazy">
+        </div>
+        <div class="join-content fade-up">
+          <h2 id="join-heading">Become a Homiq Professional</h2>
+          <p>Are you a skilled plumber or electrician in Birtamode or Jhapa? Join our growing team of home service professionals and build your career with flexible opportunities.</p>
+          <ul class="benefits-list">
+            <li>Flexible Schedule</li>
+            <li>More Customers</li>
+            <li>Professional Growth</li>
+          </ul>
+          <a href="#apply" class="btn btn-accent">Apply Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PROFESSIONAL APPLICATION FORM
+         For plumbers & electricians to join Homiq
+         ============================================ -->
+    <section id="apply" class="application-section light-bg" aria-labelledby="apply-heading">
+      <div class="application-card fade-up">
+        <h3 id="apply-heading">Join Our Team</h3>
+        <!-- 
+          FORM STRATEGY:
+          Option A (Current): Uses Formspree via fetch in script.js
+          Option B (Google Forms): Replace this <form> with a Google Form embed iframe
+          See script.js comments for full setup instructions.
+        -->
+        <form class="application-form" onsubmit="handleApplication(event)">
+          <input type="hidden" name="_subject" value="New Professional Application - Homiq">
+          <div class="form-group">
+            <label for="app-name">Full Name</label>
+            <input type="text" id="app-name" name="name" placeholder="Your full name" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="app-phone">Phone Number</label>
+            <input type="tel" id="app-phone" name="phone" placeholder="98XXXXXXXX" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="app-email">Email</label>
+            <input type="email" id="app-email" name="email" placeholder="you@email.com" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="app-city">City</label>
+            <input type="text" id="app-city" name="city" placeholder="Birtamode" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="app-profession">Profession</label>
+            <select id="app-profession" name="profession" required aria-required="true">
+              <option value="" disabled selected>Select profession</option>
+              <option value="plumber">Plumber</option>
+              <option value="electrician">Electrician</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="app-experience">Experience (Years)</label>
+            <input type="number" id="app-experience" name="experience" placeholder="e.g. 3" min="0" required aria-required="true">
+          </div>
+          <div class="form-group full">
+            <label for="app-message">Message</label>
+            <textarea id="app-message" name="message" placeholder="Tell us about yourself and your experience..."></textarea>
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit Application</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FAQ SECTION
+         Accordion with schema.org FAQ markup
+         ============================================ -->
+    <section aria-labelledby="faq-heading">
+      <div class="section-header fade-up">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <p>Everything you need to know about booking home services in Birtamode with Homiq.</p>
+      </div>
+      <div class="faq-container" itemscope itemtype="https://schema.org/FAQPage">
+        <div class="faq-item fade-up" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name" onclick="toggleFaq(this)">
+            How do I book a plumber in Birtamode?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Simply fill out our online booking form with your name, phone number, address in Birtamode, and preferred service date. We'll confirm your booking and send a verified plumber to your location.</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name" onclick="toggleFaq(this)">
+            How do I book an electrician?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">The process is the same as booking a plumber. Select "Electrical" from the service dropdown in our booking form, provide your details, and choose a convenient time for the visit.</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name" onclick="toggleFaq(this)">
+            Which areas do you currently serve?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">We currently serve Birtamode, Jhapa, Nepal. We are focused on providing the best service quality in this area before expanding to nearby locations.</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name" onclick="toggleFaq(this)">
+            Can I schedule my visit?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Yes, you can choose your preferred date when booking. We'll do our best to accommodate your schedule and confirm the exact time with you.</p>
+          </div>
+        </div>
+        <div class="faq-item fade-up" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name" onclick="toggleFaq(this)">
+            How can professionals join Homiq?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Skilled plumbers and electricians can apply through our "Join Our Team" form. We review each application, verify skills, and onboard qualified professionals to our platform.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         Phone, email, location + map placeholder
+         ============================================ -->
+    <section id="contact" class="light-bg" aria-labelledby="contact-heading">
+      <div class="section-header fade-up">
+        <h2 id="contact-heading">Contact Homiq</h2>
+        <p>Have questions? Reach out to us directly. We're here to help.</p>
+      </div>
+      <div class="contact-grid fade-up">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:+9779800000000">+977 980-000-0000</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:hello@homiq.com.np">hello@homiq.com.np</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Mega Complex, Birtamode, Jhapa, Nepal</span>
+            </div>
+          </div>
+        </div>
+        <!-- 
+          MAP PLACEHOLDER:
+          Replace this div with an embedded Google Maps iframe.
+          Use coordinates from location.json or search "Mega Complex Birtamode" on Google Maps 
+          → Share → Embed a map → copy the iframe code here.
+        -->
+        <div class="map-placeholder">
+          <div class="pin">📍</div>
+          <strong>Mega Complex, Birtamode</strong>
+          <span>Jhapa, Nepal</span>
+          <small style="margin-top:0.5rem;opacity:0.7;">(Google Map Embed Area)</small>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Homiq Logo" class="logo-img-footer">
+        <p>Your trusted partner for plumbing and electrical services in Birtamode, Jhapa. Quality work, transparent pricing, and friendly professionals.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#join">Join Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Plumbing</a></li>
+          <li><a href="#services">Electrical Repairs</a></li>
+          <li><a href="#services">House Wiring</a></li>
+          <li><a href="#services">Drain Cleaning</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Homiq. All rights reserved. Serving Birtamode, Jhapa, Nepal.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
