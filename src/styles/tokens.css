@@ -1,0 +1,35 @@
+:root {
+  /* Colour: pipe blue = plumbing, wire yellow = electrical, everywhere */
+  --ink: #10263A;
+  --paper: #F5F7F7;
+  --tint: #EAEFF2;
+  --white: #FFFFFF;
+  --line: #D3DBE1;
+  --ink-2: #41566A;
+  --line-strong: #8497A6;
+  --pipe: #1D6FB8;
+  --pipe-dk: #14578F;
+  --pipe-lt: #5BAEEF;
+  --pipe-soft: #E4EEF8;
+  --wire: #F0B400;
+  --wire-soft: #FBF3D3;
+  --danger: #B3261E;
+
+  --font-display: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Instrument Sans Variable', 'Segoe UI', system-ui, sans-serif;
+
+  /* Type scale (major third-ish) */
+  --step--1: 0.875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.35rem;
+  --step-2: 1.6rem;
+  --step-3: clamp(1.75rem, 3vw, 2.35rem);
+  --step-4: clamp(2.3rem, 5.2vw, 3.8rem);
+
+  --r: 6px;
+  --r-lg: 10px;
+  --shadow: 0 1px 2px rgba(16, 38, 58, 0.06), 0 10px 28px -12px rgba(16, 38, 58, 0.22);
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --max: 1160px;
+}
